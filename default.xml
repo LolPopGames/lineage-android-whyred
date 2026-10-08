@@ -776,6 +776,7 @@
 
   <include name="snippets/lineage.xml" />
   <include name="snippets/revived.xml" />
+  <include name="snippets/whyred.xml" />
 
   <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
 </manifest>
