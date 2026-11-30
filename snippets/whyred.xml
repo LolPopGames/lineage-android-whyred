@@ -11,4 +11,8 @@
   <project name="LineageOS/android_kernel_xiaomi_sdm660" path="kernel/xiaomi/sdm660" remote="github" revision="lineage-18.1" />
   <!-- Vendor Blobs from GitLab mirror -->
   <project name="The-Muppets/proprietary_vendor_xiaomi" path="vendor/xiaomi" remote="gitlab" revision="lineage-18.1" />
+
+  <!-- Modern Contacts App -->
+  <remove-project name="LineageOS/android_packages_apps_Contacts" />
+  <project path="packages/apps/Contacts" name="LineageOS/android_packages_apps_Contacts" revision="lineage-24.0" groups="pdk-fs" />
 </manifest>
