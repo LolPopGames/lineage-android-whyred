@@ -11,4 +11,12 @@
   <project name="LineageOS/android_kernel_xiaomi_sdm660" path="kernel/xiaomi/sdm660" remote="github" revision="lineage-18.1" />
   <!-- Vendor Blobs from GitLab mirror -->
   <project name="The-Muppets/proprietary_vendor_xiaomi" path="vendor/xiaomi" remote="gitlab" revision="lineage-18.1" />
+
+  <!-- Modern apps -->
+  <project name="LineageOS/android_packages_apps_Aperture" path="vendor/prebuilts/Aperture" remote="github" revision="lineage-24.0" />
+  <project name="LineageOS/android_packages_apps_Glimpse" path="vendor/prebuilts/Glimpse" remote="github" revision="lineage-24.0" />
+  <project name="LineageOS/android_packages_apps_Twelve" path="vendor/prebuilts/Twelve" remote="github" revision="lineage-24.0" />
+  <project name="LineageOS/android_packages_apps_Recorder" path="vendor/prebuilts/Recorder" remote="github" revision="lineage-22.0" />
+  <project name="LineageOS/android_packages_apps_Jelly" path="vendor/prebuilts/Jelly" remote="github" revision="lineage-24.0" />
+  <project name="LineageOS/android_packages_apps_Etar" path="vendor/prebuilts/Etar" remote="github" revision="lineage-24.0" />
 </manifest>
