@@ -19,4 +19,8 @@
   <project name="LineageOS/android_packages_apps_Recorder" path="vendor/prebuilts/Recorder" remote="github" revision="lineage-22.0" />
   <project name="LineageOS/android_packages_apps_Jelly" path="vendor/prebuilts/Jelly" remote="github" revision="lineage-24.0" />
   <project name="LineageOS/android_packages_apps_Etar" path="vendor/prebuilts/Etar" remote="github" revision="lineage-24.0" />
+
+  <!-- Modern apps building in the build system -->
+  <remove-project name="LineageOS/android_packages_apps_Contacts" />
+  <project name="LineageOS/android_packages_apps_Contacts" path="packages/apps/Contacts" remote="github" revision="lineage-24.0" />
 </manifest>
